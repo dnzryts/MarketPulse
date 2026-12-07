@@ -1,5 +1,7 @@
 # MarketPulse: AI market research for SGX, NASDAQ and NSE (Android)
 
+Designed and developed by **Dinesh Kumar**.
+
 An Android app (Android 8.0+) that tracks, scans and explains the market. It shows which stocks are breaking out, which are in the news, and what an AI analyst makes of them.
 
 ## Versions and changelog

@@ -4,6 +4,10 @@ All notable changes to MarketPulse. The app shows this file under Profile → Wh
 Each release adds a section at the top: `## [version] - YYYY-MM-DD`, with `### Added`, `### Changed` or `### Fixed` lists.
 The version must match `versionName` in `app/build.gradle`; the build checks this.
 
+## [3.3] - 2026-12-07
+### Added
+- Developer credit for Dinesh Kumar in Profile → About and on the What's new screen.
+
 ## [3.2] - 2026-11-25
 ### Added
 - App version and build number shown in Profile, under About.
