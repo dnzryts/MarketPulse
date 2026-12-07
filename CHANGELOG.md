@@ -7,6 +7,8 @@ The version must match `versionName` in `app/build.gradle`; the build checks thi
 ## [3.3] - 2026-12-07
 ### Added
 - Developer credit for Dinesh Kumar in Profile → About and on the What's new screen.
+### Fixed
+- The Back up button in Profile → Data is no longer cut off on narrow screens.
 
 ## [3.2] - 2026-11-25
 ### Added
